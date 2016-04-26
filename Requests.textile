@@ -1,4 +1,5 @@
-"HerokuApp":http://mgutuinformer.herokuapp.com/
+HerokuApp
+http://mgutuinformer.herokuapp.com/
 
 Post:
 Регистрация
